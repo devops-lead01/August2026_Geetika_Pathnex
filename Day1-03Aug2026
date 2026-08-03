@@ -1,0 +1,16 @@
+Hello Neeraj Bhaiya, 
+Today, I've learned about
+Load Average - It tell us how busy system CPU. It shows how many processess are working in CPU or waiting for it.
+               We usually see 3 numbers in load average. These represent the system load over the last 1 minute, Last 5                minutes and 15 minutes.
+               We use the top command to see the load average.
+I have learned about the some commands:
+1. top command
+2. free command
+3. find command
+4. head command
+5. tail command
+6. sort command
+7. df command
+8. df -h command
+9. du command
+
